@@ -1,5 +1,5 @@
 {% set python_min = "3.10" %}
-{% set version = "5.0.1" %}
+{% set version = "5.1.1" %}
 
 package:
   name: pytest-redis
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/p/pytest-redis/pytest_redis-{{ version }}.tar.gz
-  sha256: 6436d16158ffd182e688e08c4e06c613590ae9f9849127b048d85ac421043be9
+  sha256: daaadae36b78fe2a3659007b22af9b377ebbd26c2dca4296df7166af0a390351
 
 build:
   noarch: python
