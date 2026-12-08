@@ -1,4 +1,4 @@
-{% set python_min = "3.10" %}
+{% set python_min = "3.11" %}
 {% set version = "5.1.1" %}
 
 package:
@@ -11,13 +11,13 @@ source:
 
 build:
   noarch: python
-  script: {{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
+  script: {{ PYTHON }} -m pip install . -vv
   number: 0
 
 requirements:
   host:
     - python {{ python_min }}.*
-    - uv-build >=0.12,<0.13
+    - uv-build >=0.12,<0.14
     - pip
   run:
     - python >={{ python_min }}
